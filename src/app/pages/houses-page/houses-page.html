@@ -1,0 +1,36 @@
+<section class="container mx-auto">
+  <h2 class="text-3xl font-bold mb-2">Avalilable Properties</h2>
+  <h3 class="text-xl text-gray-500 mb-2">
+    {{ properties().length }} avalaible properties
+  </h3>
+</section>
+
+<section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2 px-4">
+  @for (propertie of properties(); track propertie.id; let i = $index) {
+    <div class="card bg-base-100 shadow-xl rounded-t-md overflow-hidden" >
+      <app-mini-map [lnglat]="propertie.lngLat", [zoom]="13" />
+    <!-- <figure>
+      <img src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="Shoes" />
+    </figure> -->
+    <div class="card-body">
+      <h2 class="card-title">
+        {{ propertie.name }}
+        @if (i === 1) {
+          <div class="badge badge-secondary">NEW</div>
+        }
+      </h2>
+      <p> {{propertie.description}} </p>
+      <div class="card-actions justify-end">
+
+        @for (tag of propertie.tags; track $index) {
+          <div class="badge badge-outline badge-accent"> {{tag}} </div>
+        }
+
+      </div>
+    </div>
+  </div>
+
+  }
+
+
+</section>

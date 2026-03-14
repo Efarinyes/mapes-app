@@ -57,3 +57,17 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+Launching the project in the development environment:
+1. Clone the repository
+2. Install dependencies
+3. Generate the .env file based on the .env.template file
+4. Run the command ```npm run set-envs```
+
+## Deploy
+
+```
+mapes-app.netlify.app
+```
+
